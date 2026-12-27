@@ -41,8 +41,8 @@
 
 | Category | Technologies |
 |----------|---------------|
-| **Languages** | Python • JavaScript • TypeScript • Java |
-| **Frontend** | React • Next.js • Tailwind CSS • HTML5 |
+| **Languages** | Python • JavaScript • TypeScript • Java • C++ |
+| **Frontend** | React • Next.js • Tailwind CSS • Vite • HTML5 |
 | **Backend** | Node.js • Express.js |
 | **Databases** | MongoDB • MySQL • Firebase • Supabase |
 | **Cloud & DevOps** | AWS • Docker • Git • GitHub |

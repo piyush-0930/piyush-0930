@@ -1,26 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 
   <!-- Background -->
 
-  <rect width="1200" height="460" fill="#0B1120"/>
+  <rect width="1200" height="420" fill="#0B1120"/>
 
-  <!-- Top Command -->
-
-  <rect x="20"
-        y="10"
-        width="320"
-        height="42"
-        rx="10"
-        fill="#111827"/>
-
-  <text x="45"
-        y="38"
-        fill="#E2E8F0"
-        font-size="18"
-        font-family="monospace"
-        font-weight="bold">
-    💻 $ whoami --verbose
-  </text>
+  <g transform="translate(-45, -35)">
 
   <!-- Main Terminal -->
 
@@ -120,7 +104,7 @@
         fill="#38BDF8"
         font-size="18"
         font-family="monospace">
-    Full-Stack Dev | Tech Associate
+    Full-Stack Developer
   </text>
 
   <!-- Location -->
@@ -247,5 +231,7 @@
         text-anchor="end">
     piyush_aggarwal
   </text>
+
+  </g>
 
 </svg>

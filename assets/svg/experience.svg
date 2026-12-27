@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010">
 
-<rect width="1200" height="860" fill="#0B1120"/>
+<rect width="1200" height="1010" fill="#0B1120"/>
 
 <!-- TERMINAL -->
 
 <rect x="35"
       y="55"
       width="1130"
-      height="750"
+      height="900"
       rx="20"
       fill="#0F172A"
       stroke="#1E293B"
@@ -54,13 +54,13 @@ $ cat experience.log --timeline
 <line x1="105"
       y1="185"
       x2="105"
-      y2="720"
+      y2="870"
       stroke="#334155"
       stroke-width="4"/>
 
 <!-- ROLE 1 -->
 
-<circle cx="105" cy="210" r="13" fill="#38BDF8"/>
+<circle cx="105" cy="210" r="13" fill="#00D9FF"/>
 <circle cx="105" cy="210" r="5" fill="#0F172A"/>
 
 <rect x="145"
@@ -76,15 +76,15 @@ $ cat experience.log --timeline
       width="6"
       height="115"
       rx="4"
-      fill="#38BDF8"/>
+      fill="#00D9FF"/>
 
 <text x="175"
       y="220"
-      fill="#60A5FA"
+      fill="#00D9FF"
       font-size="25"
       font-family="monospace"
       font-weight="bold">
-TRINITi Heights, Chandigarh
+True North Insights FZ LLC, UAE
 </text>
 
 <text x="175"
@@ -92,7 +92,7 @@ TRINITi Heights, Chandigarh
       fill="#38BDF8"
       font-size="18"
       font-family="monospace">
-Technology and Management Associate
+Full Stack Developer
 </text>
 
 <text x="175"
@@ -100,20 +100,21 @@ Technology and Management Associate
       fill="#CBD5E1"
       font-size="15"
       font-family="monospace">
-Worked on startup ecosystems, operations, and technical systems
+Built and scaled end-to-end full-stack web applications
 </text>
 
-<text x="860"
+<text x="1045"
       y="220"
       fill="#22C55E"
       font-size="16"
-      font-family="monospace">
-Aug 2025 - Jan 2026
+      font-family="monospace"
+      text-anchor="end">
+Jul 2026 - Oct 2026
 </text>
 
 <!-- ROLE 2 -->
 
-<circle cx="105" cy="360" r="13" fill="#FACC15"/>
+<circle cx="105" cy="360" r="13" fill="#22C55E"/>
 <circle cx="105" cy="360" r="5" fill="#0F172A"/>
 
 <rect x="145"
@@ -129,15 +130,15 @@ Aug 2025 - Jan 2026
       width="6"
       height="115"
       rx="4"
-      fill="#FACC15"/>
+      fill="#22C55E"/>
 
 <text x="175"
       y="370"
-      fill="#FACC15"
+      fill="#4ADE80"
       font-size="25"
       font-family="monospace"
       font-weight="bold">
-ISTE CUSC
+Springworks, Bangalore
 </text>
 
 <text x="175"
@@ -145,7 +146,7 @@ ISTE CUSC
       fill="#38BDF8"
       font-size="18"
       font-family="monospace">
-Secretary General - IT and Tech
+Operations Intern
 </text>
 
 <text x="175"
@@ -153,20 +154,21 @@ Secretary General - IT and Tech
       fill="#CBD5E1"
       font-size="15"
       font-family="monospace">
-Led technical initiatives and large-scale student operations
+Streamlined operational workflows and cross-team execution
 </text>
 
-<text x="860"
+<text x="1045"
       y="370"
       fill="#22C55E"
       font-size="16"
-      font-family="monospace">
-Mar 2025 - Sep 2025
+      font-family="monospace"
+      text-anchor="end">
+Jun 2026 - Jul 2026
 </text>
 
 <!-- ROLE 3 -->
 
-<circle cx="105" cy="510" r="13" fill="#A855F7"/>
+<circle cx="105" cy="510" r="13" fill="#38BDF8"/>
 <circle cx="105" cy="510" r="5" fill="#0F172A"/>
 
 <rect x="145"
@@ -182,15 +184,15 @@ Mar 2025 - Sep 2025
       width="6"
       height="115"
       rx="4"
-      fill="#A855F7"/>
+      fill="#38BDF8"/>
 
 <text x="175"
       y="520"
-      fill="#C084FC"
+      fill="#60A5FA"
       font-size="25"
       font-family="monospace"
       font-weight="bold">
-Internshala
+TRINITi Heights, Chandigarh
 </text>
 
 <text x="175"
@@ -198,7 +200,7 @@ Internshala
       fill="#38BDF8"
       font-size="18"
       font-family="monospace">
-Student Partner
+Technology and Management Associate
 </text>
 
 <text x="175"
@@ -206,20 +208,21 @@ Student Partner
       fill="#CBD5E1"
       font-size="15"
       font-family="monospace">
-Managed outreach campaigns and student community engagement
+Worked on startup ecosystems, operations, and technical systems
 </text>
 
-<text x="860"
+<text x="1045"
       y="520"
       fill="#22C55E"
       font-size="16"
-      font-family="monospace">
-Apr 2025 - Jun 2025
+      font-family="monospace"
+      text-anchor="end">
+Aug 2025 - May 2026
 </text>
 
 <!-- ROLE 4 -->
 
-<circle cx="105" cy="660" r="13" fill="#FF5F56"/>
+<circle cx="105" cy="660" r="13" fill="#FACC15"/>
 <circle cx="105" cy="660" r="5" fill="#0F172A"/>
 
 <rect x="145"
@@ -235,15 +238,15 @@ Apr 2025 - Jun 2025
       width="6"
       height="115"
       rx="4"
-      fill="#FF5F56"/>
+      fill="#FACC15"/>
 
 <text x="175"
       y="670"
-      fill="#FF5F56"
+      fill="#FACC15"
       font-size="25"
       font-family="monospace"
       font-weight="bold">
-ArchFin Professionals
+ISTE CUSC
 </text>
 
 <text x="175"
@@ -251,7 +254,7 @@ ArchFin Professionals
       fill="#38BDF8"
       font-size="18"
       font-family="monospace">
-Content Intern
+Secretary General - IT and Tech
 </text>
 
 <text x="175"
@@ -259,23 +262,78 @@ Content Intern
       fill="#CBD5E1"
       font-size="15"
       font-family="monospace">
-Worked on content strategy and digital publishing workflows
+Led technical initiatives and large-scale student operations
 </text>
 
-<text x="860"
+<text x="1045"
       y="670"
       fill="#22C55E"
       font-size="16"
+      font-family="monospace"
+      text-anchor="end">
+Mar 2025 - Sep 2025
+</text>
+
+<!-- ROLE 5 -->
+
+<circle cx="105" cy="810" r="13" fill="#A855F7"/>
+<circle cx="105" cy="810" r="5" fill="#0F172A"/>
+
+<rect x="145"
+      y="780"
+      width="930"
+      height="115"
+      rx="16"
+      fill="#111827"
+      stroke="#1E293B"/>
+
+<rect x="145"
+      y="780"
+      width="6"
+      height="115"
+      rx="4"
+      fill="#A855F7"/>
+
+<text x="175"
+      y="820"
+      fill="#C084FC"
+      font-size="25"
+      font-family="monospace"
+      font-weight="bold">
+Internshala
+</text>
+
+<text x="175"
+      y="852"
+      fill="#38BDF8"
+      font-size="18"
       font-family="monospace">
-Apr 2022 - May 2022
+Student Partner
+</text>
+
+<text x="175"
+      y="882"
+      fill="#CBD5E1"
+      font-size="15"
+      font-family="monospace">
+Managed outreach campaigns and student community engagement
+</text>
+
+<text x="1045"
+      y="820"
+      fill="#22C55E"
+      font-size="16"
+      font-family="monospace"
+      text-anchor="end">
+Apr 2025 - Jun 2025
 </text>
 
 <!-- FOOTER -->
 
-<circle cx="60" cy="785" r="4" fill="#22C55E"/>
+<circle cx="60" cy="935" r="4" fill="#22C55E"/>
 
 <text x="75"
-      y="790"
+      y="940"
       fill="#22C55E"
       font-size="15"
       font-family="monospace">
@@ -283,7 +341,7 @@ main
 </text>
 
 <text x="1070"
-      y="790"
+      y="940"
       fill="#CBD5E1"
       font-size="15"
       font-family="monospace"

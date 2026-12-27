@@ -244,12 +244,7 @@
 
     > identity confirmed
 
-    <tspan fill="white">_</tspan>
-
-    <animate attributeName="opacity"
-             values="1;0;1"
-             dur="1s"
-             repeatCount="indefinite"/>
+    <tspan fill="white">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan>
 
   </text>
 
